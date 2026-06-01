@@ -78,4 +78,12 @@ Risco e Volatilidade: "Explique as três fases de mercado de Charles Dow aplicad
 Segurança e Custódia: "Quais são as implicações de manter criptoativos em corretoras versus a custódia própria, considerando riscos de contraparte e ordens executivas governamentais?"
 Inovação Tecnológica: "Como a Lightning Network permite que o Bitcoin seja usado para microtransações (como em Jericoacoara) e qual sua importância para a escalabilidade da rede?"
 Potencial de Mercado: "Com base na tese de que o Bitcoin pode capturar parte do 'prêmio monetário' de outros ativos (como imóveis e ouro), descreva o potencial de valorização caso ele atinja 2% do mercado global de ativos
-."
+
+--------------------------------------------------------------------------------
+Engenharia de Prompts e "Cicatrizes": Usei o prompt abaixo =>
+
+Contexto e Objetivos: crie um README.MD explicando a principal diferença entre Criptomoedas e moedas fiduciárias
+Miniguia de Estudo (Entrega Final): Apresente o resultado final consolidado, que deve conter:
+Resumos estruturados do assunto;
+Um glossário com os principais conceitos aprendidos;
+Um conjunto de prompts reutilizáveis que possam apoiar futuras revisões sobre o tema.
